@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aseem Bhalla portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121212;--panel:#1c1c1c;--ink:#f2f0eb;--mute:#a9a59c;--acc:#ff8a1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}
+img{max-width:100%;display:block}
+h1,h2{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(18,18,18,.92);backdrop-filter:blur(6px);border-bottom:1px solid #2a2a2a}
+nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);white-space:nowrap}
+nav b{font-family:Archivo,sans-serif;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute);font-size:14px;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,52px)}
+.hero .role{color:var(--acc);font-weight:600;margin:14px 0 18px;font-size:18px}
+.hero p{color:var(--mute);max-width:60ch}
+.hero .pics{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;height:min(78vh,640px)}
+.hero .pics img{width:100%;height:100%;object-fit:cover;border-radius:6px;cursor:zoom-in}
+.hero .pics div{display:grid;gap:10px;grid-template-rows:1fr 1fr;min-height:0}
+.hero .pics div img{min-height:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:14px;color:var(--mute)}
+.facts strong{display:block;color:var(--ink);font-size:15px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .pics{height:520px}}
+</style>
+<nav><div class="wrap scroll"><b>Aseem Bhalla</b><a href="#characters">Characters</a><a href="#continuity">Continuity</a><a href="#scenes">Scenes</a><a href="#portraits">Portraits</a><a href="#materials">Materials</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>Aseem Bhalla</h1>
+    <div class="role">Digital imaging · stylized 2D characters · cinematic stills</div>
+    <p>Selected images from my YouTube Shorts and social channels. Each set keeps one look across every frame: the same character design, palette, lighting and surface finish, from flat sticker art to photoreal scenes.</p>
+    <p>Images are AI-assisted: generated in Google Flow from my own prompts, references and art direction, then cleaned up for final use. Click any image to view it full size.</p>
+    <div class="facts">
+      <span><strong>17 images</strong>5 sections</span>
+      <span><strong>Projects</strong>StuntScape, WAAD, MeiMay, Captain Bharat</span>
+      <span><strong>Also works in</strong>Photoshop, After Effects, 3ds Max</span>
+    </div>
+  </div>
+  <div class="pics">
+    <img src="img/meimay_duo.jpg" alt="Kung fu mother and daughter training at a table in a mountain temple courtyard" data-i="meimay_duo">
+    <div>
+      <img src="img/martial.jpg" alt="Stylized sticker of a young kung fu girl in red, on green screen" data-i="martial">
+      <img src="img/parkour.jpg" alt="Athlete leaping along a stone lane while a crowd films on phones" data-i="parkour">
+    </div>
+  </div>
+</div></header>
+
+<style>
+.sec h2{font-size:clamp(28px,3.6vw,40px)}
+.sec .lead{color:var(--mute);max-width:68ch;margin:10px 0 26px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+figure{margin:0;background:var(--panel);border-radius:6px;overflow:hidden}
+figure img{width:100%;aspect-ratio:var(--ar);object-fit:cover;cursor:zoom-in;transition:transform .3s}
+figure:hover img{transform:scale(1.02)}
+figcaption{padding:12px 14px 14px;font-size:14px;color:var(--mute)}
+figcaption b{display:block;color:var(--ink);font-weight:600;font-size:15px;margin-bottom:2px}
+.sec:nth-of-type(even){background:#161616}
+</style>
+<main id="gallery"></main>
+
+<style>
+footer{border-top:1px solid #2a2a2a}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+footer h2{font-size:32px;grid-column:1/-1}
+footer p{margin:0;color:var(--mute);font-size:15px}
+footer p strong{display:block;color:var(--ink)}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p><strong>Email</strong>aseembhalla.ai@gmail.com</p>
+  <p><strong>StuntScape</strong><a href="https://www.youtube.com/@thestuntscape">youtube.com/@thestuntscape</a></p>
+  <p><strong>WAAD</strong><a href="https://www.instagram.com/worldasadataset">instagram.com/worldasadataset</a></p>
+  <p><strong>Location</strong>New Delhi, India · remote</p>
+</div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:20;background:rgba(8,8,8,.96);display:none;align-items:center;justify-content:center;padding:56px 16px 72px}
+#lb.on{display:flex}
+#lb img{max-height:100%;max-width:100%;object-fit:contain;border-radius:4px}
+#lb p{position:absolute;bottom:18px;left:16px;right:16px;text-align:center;margin:0;color:var(--mute);font-size:14px}
+#lb button{position:absolute;background:#222;color:var(--ink);border:1px solid #333;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
+#lb button:focus-visible{outline:2px solid var(--acc)}
+#lbx{top:10px;right:12px}#lbp{left:12px;top:50%}#lbn{right:12px;top:50%}
+</style>
+<div id="lb" role="dialog" aria-label="Image viewer"><img id="lbi" alt=""><p id="lbc"></p><button id="lbx" aria-label="Close">×</button><button id="lbp" aria-label="Previous">‹</button><button id="lbn" aria-label="Next">›</button></div>
+
+<script>
+{
+const S=[
+ {id:'characters',t:'Stylized characters',l:'Flat, sticker-style 2D character art: clean outlines, simple cel shading and poses that read at a glance, kept on-model from one pose to the next.',w:0,items:[
+  ['martial','May, fighting stance','Kid kung fu character for the MeiMay channel, on a green-screen plate ready to composite.'],
+  ['wide_dec06','Mei and May, duo sticker','Mother-and-daughter pair matched to the same outline weight and palette.'],
+  ['nov08_a','Viva, greeting pose','Illustrated host for the WAAD data channel.'],
+  ['nov08_b','Viva, neutral pose','Same character redrawn in a second pose: hair, glasses and hoodie unchanged.']]},
+ {id:'continuity',t:'Continuity across shots',l:'Cinematic stills for short films. The same characters, costumes, location and light carry from frame to frame, so the shots cut together.',w:0,items:[
+  ['meimay_duo','MeiMay: table training','Mother and daughter in a temple courtyard; soft overcast key light.'],
+  ['meimay_2','MeiMay: meditation','Same courtyard, costumes and light from a wider angle.'],
+  ['captain','Captain Bharat: village lane','Original superhero in a tricolour suit, seen from behind at golden hour.']]},
+ {id:'scenes',t:'Cinematic scenes',l:'Wide photoreal frames built around a crowd and a long lens, so the action reads as real phone footage. Natural light and readable depth from foreground to sky.',w:0,items:[
+  ['parkour','Old-town wall run','Over-the-shoulder crowd framing, warm stone and bougainvillea.'],
+  ['trampoline','Clifftop trampoline','Sunset backlight with the athlete held small against the sky.'],
+  ['sydney','Harbour aerial','Clear midday aerial of a harbour city with layered depth to the horizon.']]},
+ {id:'portraits',t:'Portraits and plates',l:'Character portraits with matched lighting, plus a clean chroma-key plate that can be composited into any background.',w:0,items:[
+  ['officer','Station officer','Low practical light, damp walls and worn khaki.'],
+  ['judge_court','Judge in court','Wood-panelled courtroom with a window key light.'],
+  ['judge_green','Judge, green-screen plate','The same character on an even green backdrop for keying.'],
+  ['cat','Studio kitten','Black kitten on flat hot pink, used as the Meme Meow channel portrait.']]},
+ {id:'materials',t:'Materials and textures',l:'Close studies of surfaces: fired clay, honey, wax comb and woven fabric, each with believable light and texture detail.',w:1,items:[
+  ['honeypot','Terracotta honey pot','Clay grain, a wooden dipper and translucent drips on white.'],
+  ['honeycomb','Honeycomb macro','Wax cells, glossy honey and capped comb in one frame.'],
+  ['flag','Fabric study','Wind-blown cloth with stitching and folds against a clear sky.']]}
+];
+const AR={wide_dec06:'16/9',sydney:'1/1',honeypot:'1/1',flag:'1/1',nov08_a:'3/4',nov08_b:'3/4'};
+const all=[];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('gallery').innerHTML=S.map(s=>`<section class="band sec" id="${s.id}"><div class="wrap"><h2>${esc(s.t)}</h2><p class="lead">${esc(s.l)}</p><div class="grid${s.w?' wide':''}">`+s.items.map(([f,t,c])=>{all.push([f,t,c]);return `<figure><img loading="lazy" src="img/${f}.jpg" alt="${esc(t)}" data-i="${f}" style="--ar:${AR[f]||'9/16'}"><figcaption><b>${esc(t)}</b>${esc(c)}</figcaption></figure>`}).join('')+`</div></div></section>`).join('');
+const lb=document.getElementById('lb'),li=document.getElementById('lbi'),lc=document.getElementById('lbc');
+let cur=0;
+const open=i=>{cur=(i+all.length)%all.length;const [f,t,c]=all[cur];li.src='img/'+f+'.jpg';li.alt=t;lc.textContent=t+' · '+c;lb.classList.add('on');document.getElementById('lbx').focus()};
+const close=()=>lb.classList.remove('on');
+document.addEventListener('click',e=>{const im=e.target.closest('img[data-i]');if(im&&!lb.contains(im)){open(all.findIndex(a=>a[0]===im.dataset.i))}});
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>open(cur-1);
+document.getElementById('lbn').onclick=()=>open(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+}
+</script>
+</body>
+</html>
